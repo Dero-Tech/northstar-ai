@@ -94,3 +94,43 @@ Last updated: December 9, 2026
 - [Day 2 — Claude API Integration](docs/day-02-claude-integration.md)
 
 Project currently under active development.
+
+## Day 3 — Database and Resource Retrieval
+
+Status: Implemented and tested
+
+NorthStar AI now includes a SQLite-backed healthcare
+resource repository with automated JSON ingestion,
+data validation, duplicate prevention, and keyword
+retrieval with relevance scoring.
+
+### Current Development Metrics
+
+| Metric | Result |
+|---|---|
+| Automated tests | 21 passing |
+| Claude API tests | 9 |
+| Database tests | 12 |
+| Initial resource records | 5 |
+| Latest test execution | 2.85 seconds |
+
+### Reproduce the Database
+
+```bash
+python -m app.database
+python -m scripts.seed_database
+python -m pytest -q
+```
+
+### Responsible AI Foundation
+
+Resource records include official source URLs,
+eligibility information, and verification dates.
+
+The application is intended for resource navigation,
+not medical diagnosis or treatment recommendations.
+
+Source-grounded Claude integration and comprehensive
+AI safety evaluations are planned for future milestones.
+
+[Day 3 Engineering Documentation](docs/day-03-database.md)

@@ -1,0 +1,68 @@
+
+[
+  {
+    "name": "Michigan 211",
+    "organization": "Michigan 211",
+    "category": "community_assistance",
+    "description": "Free referrals for food, housing, utilities and other community services.",
+    "eligibility": "Michigan residents seeking assistance.",
+    "location": "Michigan",
+    "phone": "211",
+    "website": "https://mi211.org/",
+    "source_url": "https://mi211.org/",
+    "verified_at": "2026-12-29",
+    "is_active": 1
+  },
+  {
+    "name": "Healthy Michigan Plan",
+    "organization": "Michigan Department of Health and Human Services",
+    "category": "healthcare",
+    "description": "Affordable health coverage for qualifying Michigan adults.",
+    "eligibility": "Michigan residents ages 19-64 who meet current program requirements.",
+    "location": "Michigan",
+    "phone": "855-789-5610",
+    "website": "https://www.michigan.gov/healthymiplan",
+    "source_url": "https://www.michigan.gov/healthymiplan",
+    "verified_at": "2026-12-29",
+    "is_active": 1
+  },
+  {
+    "name": "VA Ann Arbor Mental Health",
+    "organization": "Department of Veterans Affairs",
+    "category": "mental_health",
+    "description": "Veteran-focused inpatient and outpatient behavioral health services.",
+    "eligibility": "Veterans. Contact VA to confirm individual eligibility.",
+    "location": "Ann Arbor, Michigan",
+    "phone": "734-845-3471",
+    "website": "https://www.va.gov/ann-arbor-health-care/",
+    "source_url": "https://www.va.gov/ann-arbor-health-care/make-an-appointment/",
+    "verified_at": "2026-12-29",
+    "is_active": 1
+  },
+  {
+    "name": "Veterans Crisis Line",
+    "organization": "Department of Veterans Affairs",
+    "category": "crisis_support",
+    "description": "Free confidential crisis support available 24 hours a day.",
+    "eligibility": "Veterans and people concerned about a veteran.",
+    "location": "United States",
+    "phone": "988, press 1",
+    "website": "https://www.veteranscrisisline.net/",
+    "source_url": "https://www.va.gov/detroit-health-care/health-services/mental-health-care/",
+    "verified_at": "2026-12-29",
+    "is_active": 1
+  },
+  {
+    "name": "Dearborn Vet Center",
+    "organization": "Department of Veterans Affairs",
+    "category": "veteran_services",
+    "description": "No-cost counseling and referral services for eligible military-connected individuals.",
+    "eligibility": "Eligible veterans, service members and family members. Confirm with the center.",
+    "location": "Dearborn, Michigan",
+    "phone": null,
+    "website": "https://www.va.gov/dearborn-vet-center/",
+    "source_url": "https://www.va.gov/dearborn-vet-center/",
+    "verified_at": "2026-12-29",
+    "is_active": 1
+  }
+]
