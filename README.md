@@ -134,3 +134,47 @@ Source-grounded Claude integration and comprehensive
 AI safety evaluations are planned for future milestones.
 
 [Day 3 Engineering Documentation](docs/day-03-database.md)
+
+## Day 4 — Retrieval-Augmented Generation
+
+Status: Implemented and tested
+
+NorthStar AI now integrates its SQLite resource
+repository with the Anthropic Claude API through
+a dedicated RAG service.
+
+### Implemented Capabilities
+
+- Keyword-based resource retrieval
+- Structured context augmentation
+- Context-aware Claude responses
+- Database-backed source attribution
+- Deterministic no-match fallback
+- Input and context validation
+- Responsible AI safety notices
+
+### Development Metrics
+
+| Metric | Result |
+|---|---|
+| Automated tests | 36 passing |
+| Claude API tests | 9 |
+| Database tests | 12 |
+| RAG and context tests | 15 |
+| Resource records | 5 |
+| Live RAG integration | Successful |
+| No-match fallback | Successful |
+
+### Run a RAG Demonstration
+
+```bash
+python -c "from app.rag_service import answer_question; print(answer_question('housing assistance'))"
+```
+
+A configured Anthropic API key and initialized
+resource database are required for matched queries.
+
+NorthStar AI remains an experimental resource
+navigation application, not a medical advice system.
+
+[Day 4 Engineering Documentation](docs/day-04-rag.md)
