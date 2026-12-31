@@ -178,3 +178,38 @@ NorthStar AI remains an experimental resource
 navigation application, not a medical advice system.
 
 [Day 4 Engineering Documentation](docs/day-04-rag.md)
+## Day 5 — FastAPI REST API
+
+Status: Implemented and tested
+
+### Completed Features
+
+- REST API for resource navigation
+- Pydantic request and response validation
+- Resource listing and search endpoints
+- Source-grounded AI question endpoint
+- Application health endpoint
+- Swagger API documentation
+- Database and AI service error handling
+- 23 new automated API tests
+
+### Current Testing Status
+
+59 automated tests passing.
+
+### Run the Backend
+
+```bash
+python -m uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+```
+
+API documentation:
+http://127.0.0.1:8000/docs
+
+### Next Steps
+
+- Streamlit frontend
+- Responsible AI evaluations
+- Deployment and user feedback
+
+[Day 5 Engineering Documentation](docs/day-05-fastapi.md)
